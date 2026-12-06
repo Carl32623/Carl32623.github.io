@@ -1,1 +1,26 @@
+---
+---
 
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+/* Increase the overall width of the website */
+@media (min-width: 1280px) {
+
+    /* Header and navigation */
+    .masthead__inner-wrap {
+        max-width: 1600px;
+    }
+
+    /* Main content and sidebar */
+    #main {
+        max-width: 1600px;
+    }
+
+    /* Footer */
+    .page__footer footer {
+        max-width: 1600px;
+    }
+}
