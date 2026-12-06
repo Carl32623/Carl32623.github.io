@@ -1,3 +1,13 @@
 main:
+  - title: "Home"
+    url: /
   - title: "Self-Assesment"
     url: /about/
+  - title: "Code Review"
+    url: /code-review/
+  - title: "Software Engineering"
+    url: /software-engineering/
+  - titel: "Data Structures & Algorithms"
+    url: /algorithms/
+  - title: "Databases"
+    url: /databases/
