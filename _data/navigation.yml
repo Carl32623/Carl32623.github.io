@@ -7,7 +7,7 @@ main:
     url: /code-review/
   - title: "Software Engineering"
     url: /software-engineering/
-  - title: "Algorithms"
+  - title: "Algorithms & Data Structures"
     url: /algorithms/
   - title: "Databases"
     url: /databases/
