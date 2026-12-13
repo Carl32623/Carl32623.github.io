@@ -31,7 +31,7 @@ track item quantities, and receive low-stock notifications.
 
 *Description of implemented enhancements coming soon.*
 
-### Application Screenshots
+### Project Screenshots
 
 *Screenshots coming soon.*
 
