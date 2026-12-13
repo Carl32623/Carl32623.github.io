@@ -79,7 +79,52 @@ design and engineering enhancement.
 
 ### Artifact Enhancements
 
-*Description of implemented enhancements coming soon.*
+#### Live Inventory Search
+
+The primary enhancement implemented during my CS 499 capstone
+was the addition of a live search feature to the Inventory
+Management App.
+
+The original application required users to manually browse
+through their inventory to locate specific items. This approach
+could become inefficient as the number of inventory items
+increased.
+
+The enhanced application introduces a search field that allows
+users to filter inventory items in real time as they type.
+This improvement makes locating specific inventory items
+faster and more convenient while improving the overall
+usability of the application.
+
+#### Before and After Comparison
+
+| Original Application | Enhanced Application |
+|---|---|
+| Manual inventory browsing | Real-time inventory searching |
+| Users must locate items manually | Users can filter displayed items |
+| No dedicated search functionality | Integrated search field |
+| Less convenient for large inventories | Improved inventory accessibility |
+
+#### Skills Demonstrated
+
+- Java application development
+- Android user interface design
+- Event-driven programming
+- Inventory data filtering
+- Software maintenance and enhancement
+- User experience improvement
+- Functional testing
+- Code documentation
+
+#### Benefits of the Enhancement
+
+- Improved application usability
+- Reduced time spent locating inventory items
+- More efficient inventory navigation
+- Improved user experience
+- Better support for larger inventories
+
+[View Enhanced Source Code](https://github.com/Carl32623/Carl32623.github.io/tree/master/artifacts/software-engineering/enhanced){: .btn .btn--primary}
 
 ### Project Screenshots
 
@@ -91,5 +136,10 @@ design and engineering enhancement.
 
 ### Source Code
 
-- Original Artifact (Coming Soon)
-- Enhanced Artifact (Coming Soon)
+Both versions of the Inventory Management App are available
+for review through my GitHub repository.
+
+| Artifact | Description | Source Code |
+|---|---|---|
+| Original | Original CS 360 application | [View Source Code](https://github.com/Carl32623/Carl32623.github.io/tree/master/artifacts/software-engineering/original) |
+| Enhanced | CS 499 application with live inventory search | [View Source Code](https://github.com/Carl32623/Carl32623.github.io/tree/master/artifacts/software-engineering/enhanced) |
