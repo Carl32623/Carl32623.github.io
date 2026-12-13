@@ -435,7 +435,13 @@ settings, and authenticated database connections.
 
 ### Artifact Narrative
 
-*Artifact narrative coming soon.*
+The artifact I selected for the databases category is the Animal Rescue Dashboard originally developed during July and August 2025 for CS 340: Client/Server Development. The application was designed for Grazioso Salvare, a fictional organization that identifies shelter animals suitable for search and rescue training. The application uses Python, MongoDB, PyMongo, and Plotly Dash to retrieve, filter, and visualize animal shelter records through an interactive dashboard.
+
+I selected this artifact because it demonstrates my ability to develop database-driven applications and integrate database operations with a user interface. My enhancements included advanced search functionality, dynamic query construction, distinct value retrieval, field projection, and database-level sorting and pagination capabilities within the database driver. I also replaced the original Apporto database connection with a local MongoDB connection. These enhancements improved the application's flexibility, portability, and maintainability while preserving its original functionality.
+
+This enhancement primarily addressed course outcomes three and four by applying database design principles, evaluating existing functionality, and utilizing appropriate tools and techniques to improve the application. It also partially addressed course outcome two through technical documentation and clear communication of database functionality. Removing hardcoded remote database credentials and implementing input validation supported aspects of course outcome five, although additional security measures, such as authenticated database connections, remain opportunities for future improvement.
+
+Throughout the enhancement process, I gained a better understanding of MongoDB query operators, dynamic data retrieval, and the separation of database operations from application logic. One challenge involved transitioning the application from the university's Apporto environment to a local development environment. Testing helped me verify the enhanced functionality, including a multi-criteria search that narrowed 10,000 records to 124 matching results and validation that prevented invalid age ranges. This experience reinforced the importance of designing database applications that are flexible, reliable, and maintainable.
 
 ### Source Code
 
