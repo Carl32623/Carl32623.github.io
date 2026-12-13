@@ -201,7 +201,144 @@ of the university's development environment.
 
 ### Database Design and Functionality
 
-*Database design and functionality coming soon.*
+#### Database Architecture
+
+The application utilizes MongoDB, a NoSQL document-oriented
+database, to store and retrieve animal shelter records.
+
+The application separates database operations from the
+dashboard interface through a dedicated Python CRUD module.
+
+| Component | Responsibility |
+|---|---|
+| MongoDB | Persistent document storage |
+| PyMongo | Communication with MongoDB |
+| AnimalShelter Class | Database operations and query construction |
+| Pandas | Data processing |
+| Plotly Dash | User interface and data visualization |
+
+This separation of responsibilities improves modularity,
+maintainability, and code reusability.
+
+#### Database Structure
+
+| Property | Value |
+|---|---|
+| Database Management System | MongoDB |
+| Database Name | AAC |
+| Collection Name | animals |
+| Database Model | NoSQL document-oriented |
+| Database Driver | PyMongo |
+| Connection | Local MongoDB instance |
+
+Each animal record is stored as a document within the
+animals collection.
+
+The following fields are utilized by the enhanced
+search functionality:
+
+| Field | Description |
+|---|---|
+| animal_type | Type of animal |
+| breed | Animal breed |
+| age_upon_outcome_in_weeks | Animal age in weeks |
+| sex_upon_outcome | Sex of the animal |
+| outcome_type | Recorded shelter outcome |
+
+#### Dynamic Query Construction
+
+The enhanced application constructs MongoDB queries
+based on user-selected search criteria.
+
+The following example demonstrates a query that
+retrieves dogs between 26 and 156 weeks of age.
+
+```python
+query = {
+    "animal_type": "Dog",
+    "age_upon_outcome_in_weeks": {
+        "$gte": 26,
+        "$lte": 156
+    }
+}
+```
+
+The `$gte` and `$lte` operators allow the application
+to retrieve records within a specified age range.
+
+The query is constructed dynamically, allowing users
+to combine multiple search criteria without requiring
+a separate predefined query for every combination.
+
+#### Database-Level Retrieval
+
+The enhanced `read()` method supports sorting,
+pagination, and field projection.
+
+```python
+cursor = self.collection.find(query, projection)
+
+if sort:
+    cursor = cursor.sort(sort)
+
+if skip > 0:
+    cursor = cursor.skip(skip)
+
+if limit > 0:
+    cursor = cursor.limit(limit)
+
+return list(cursor)
+```
+
+| Operation | Purpose |
+|---|---|
+| find() | Retrieve matching documents |
+| sort() | Control document ordering |
+| skip() | Skip a specified number of records |
+| limit() | Restrict the number of returned records |
+| projection | Select which document fields are returned |
+
+These operations provide greater control over database
+retrieval and establish a foundation for future
+scalability improvements.
+
+#### Distinct Value Retrieval
+
+MongoDB's `distinct()` operation is used to retrieve
+unique values from a specified document field.
+
+```python
+values = self.collection.distinct(field, query)
+```
+
+This functionality allows the dashboard to dynamically
+populate search dropdown menus using values stored
+within the database.
+
+#### Input Validation and Error Handling
+
+The application incorporates validation and exception
+handling to improve reliability.
+
+- Validates dictionary-based database queries.
+- Validates minimum and maximum age selections.
+- Handles database operation exceptions.
+- Removes empty values from dropdown options.
+- Provides feedback through matching record counts.
+
+These practices demonstrate the importance of reliable
+database operations and appropriate handling of user
+input.
+
+#### Design Considerations
+
+The enhanced database driver supports database-level
+sorting and pagination, while the current dashboard
+uses client-side table sorting and pagination.
+
+Future improvements could include database indexing,
+server-side pagination, configurable connection
+settings, and authenticated database connections.
 
 ### Application Screenshots
 
