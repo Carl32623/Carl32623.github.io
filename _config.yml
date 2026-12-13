@@ -57,8 +57,8 @@ plugins:
   - jekyll-include-cache
 
 author:
-  name   : "Carl LaLonde"
-  avatar : "/assets/images/bio-photo.png"
+  name: "Carl LaLonde"
+  avatar: "/assets/images/bio-photo.jpg"
   bio    : "Computer Science student at Southern New Hampshire University with a concentration in Software Engineering."
   links:
     - label: "Website"
