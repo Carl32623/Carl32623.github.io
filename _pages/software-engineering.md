@@ -126,7 +126,7 @@ usability of the application.
 
 [View Enhanced Source Code](https://github.com/Carl32623/Carl32623.github.io/tree/master/artifacts/software-engineering/enhanced){: .btn .btn--primary}
 
-#### Project Screenshots
+#### Application Screenshots
 
 <h3>Application Screenshots</h3>
 
