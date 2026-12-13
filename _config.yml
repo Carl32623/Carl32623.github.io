@@ -58,7 +58,7 @@ plugins:
 
 author:
   name   : "Carl LaLonde"
-  avatar : "/assets/images/bio-photo.jpg"
+  avatar : "/assets/images/bio-photo.png"
   bio    : "Computer Science student at Southern New Hampshire University with a concentration in Software Engineering."
   links:
     - label: "Website"
