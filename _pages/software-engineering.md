@@ -126,9 +126,77 @@ usability of the application.
 
 [View Enhanced Source Code](https://github.com/Carl32623/Carl32623.github.io/tree/master/artifacts/software-engineering/enhanced){: .btn .btn--primary}
 
-### Project Screenshots
+#### Project Screenshots
 
-*Screenshots coming soon.*
+<h3>Application Screenshots</h3>
+
+<p>
+The following screenshots demonstrate the original Inventory
+Management App and the live search functionality implemented
+during my CS 499 capstone enhancement.
+</p>
+
+<h4>Original and Enhanced Application Comparison</h4>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px;">
+
+  <div style="text-align: center;">
+    <img src="{{ '/assets/images/software-engineering/original-inventory.png' | relative_url }}"
+         alt="Original inventory management screen"
+         style="width: 100%; max-width: 280px; border: 1px solid #888; border-radius: 8px;">
+    <p><strong>Figure 1: Original Application</strong></p>
+    <p style="font-size: 0.85em;">
+      The original inventory interface required users to manually
+      browse through their inventory items.
+    </p>
+  </div>
+
+  <div style="text-align: center;">
+    <img src="{{ '/assets/images/software-engineering/enhanced-inventory.png' | relative_url }}"
+         alt="Enhanced inventory management screen with search field"
+         style="width: 100%; max-width: 280px; border: 1px solid #888; border-radius: 8px;">
+    <p><strong>Figure 2: Enhanced Application</strong></p>
+    <p style="font-size: 0.85em;">
+      The enhanced interface includes a dedicated search field.
+      Clearing the search restores the complete inventory.
+    </p>
+  </div>
+
+</div>
+
+<h4>Live Search Functionality</h4>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px;">
+
+  <div style="text-align: center;">
+    <img src="{{ '/assets/images/software-engineering/live-search.png' | relative_url }}"
+         alt="Live inventory search displaying filtered results"
+         style="width: 100%; max-width: 280px; border: 1px solid #888; border-radius: 8px;">
+    <p><strong>Figure 3: Live Search Results</strong></p>
+    <p style="font-size: 0.85em;">
+      Inventory items are filtered in real time as the user
+      enters a search query.
+    </p>
+  </div>
+
+  <div style="text-align: center;">
+    <img src="{{ '/assets/images/software-engineering/no-results.png' | relative_url }}"
+         alt="Inventory search with no matching results"
+         style="width: 100%; max-width: 280px; border: 1px solid #888; border-radius: 8px;">
+    <p><strong>Figure 4: No Matching Results</strong></p>
+    <p style="font-size: 0.85em;">
+      The application demonstrates its behavior when a search
+      query does not match any inventory items.
+    </p>
+  </div>
+
+</div>
+
+<p>
+These screenshots demonstrate how the live search enhancement
+improves inventory navigation and application usability while
+preserving the original inventory management functionality.
+</p>
 
 ### Artifact Narrative
 
