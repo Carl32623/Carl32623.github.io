@@ -243,7 +243,94 @@ does not include neural network training time.
 
 ### Application Screenshots
 
-*Algorithm visualizations coming soon.*
+<p>
+The following visualizations demonstrate the original maze
+environment, the paths taken by both algorithms, and their
+recorded execution results.
+</p>
+
+<h4>Original Maze Environment</h4>
+
+<div style="text-align: center;">
+  <img src="{{ '/assets/images/algorithms/original-maze.png' | relative_url }}"
+       alt="Original 8x8 treasure maze environment"
+       style="width: 100%; max-width: 350px; border: 1px solid #888; border-radius: 8px;">
+  <p><strong>Figure 1: Original Maze Environment</strong></p>
+  <p style="font-size: 0.85em;">
+    The original 8x8 maze environment used to train and
+    evaluate the intelligent pirate agent.
+  </p>
+</div>
+
+<h4>Algorithm Path Comparison</h4>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px;">
+
+  <div style="text-align: center;">
+    <img src="{{ '/assets/images/algorithms/bfs-maze.png' | relative_url }}"
+         alt="Breadth-first search shortest path through the maze"
+         style="width: 100%; max-width: 350px; border: 1px solid #888; border-radius: 8px;">
+    <p><strong>Figure 2: Breadth-First Search</strong></p>
+    <p style="font-size: 0.85em;">
+      BFS identifies a shortest path through the maze,
+      reaching the treasure in 24 moves.
+    </p>
+  </div>
+
+  <div style="text-align: center;">
+    <img src="{{ '/assets/images/algorithms/dqn-maze.png' | relative_url }}"
+         alt="Deep Q-learning agent navigation through the maze"
+         style="width: 100%; max-width: 350px; border: 1px solid #888; border-radius: 8px;">
+    <p><strong>Figure 3: Deep Q-Learning</strong></p>
+    <p style="font-size: 0.85em;">
+      The trained DQN agent successfully navigates the
+      maze and reaches the treasure in 24 moves.
+    </p>
+  </div>
+
+</div>
+
+<h4>Algorithm Execution Results</h4>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px;">
+
+  <div style="text-align: center;">
+    <a href="{{ '/assets/images/algorithms/bfs-execution.png' | relative_url }}">
+      <img src="{{ '/assets/images/algorithms/bfs-execution.png' | relative_url }}"
+           alt="Breadth-first search execution results"
+           style="width: 100%; border: 1px solid #888; border-radius: 8px;">
+    </a>
+    <p><strong>Figure 4: BFS Execution Results</strong></p>
+    <p style="font-size: 0.85em;">
+      Recorded BFS execution results, including
+      successful treasure retrieval and execution time.
+    </p>
+  </div>
+
+  <div style="text-align: center;">
+    <a href="{{ '/assets/images/algorithms/dqn-execution.png' | relative_url }}">
+      <img src="{{ '/assets/images/algorithms/dqn-execution.png' | relative_url }}"
+           alt="Deep Q-learning execution results"
+           style="width: 100%; border: 1px solid #888; border-radius: 8px;">
+    </a>
+    <p><strong>Figure 5: DQN Execution Results</strong></p>
+    <p style="font-size: 0.85em;">
+      Recorded execution results for the trained
+      deep Q-learning agent.
+    </p>
+  </div>
+
+</div>
+
+<p style="font-size: 0.85em; text-align: center;">
+Click either execution results image to view it at full size.
+</p>
+
+<p>
+These visualizations demonstrate how two different algorithmic
+approaches can successfully solve the same computational problem
+while exhibiting different execution costs and characteristics.
+</p>
 
 ### Artifact Narrative
 
