@@ -13,15 +13,15 @@ The Inventory Management App was originally developed in
 February 2025 during CS 360: Mobile Architecture and Programming
 at Southern New Hampshire University.
 
-The application is a vative Android mobile application designed
+The application is a native Android mobile application designed
 to help users manage inventory, track item quantities, and 
 receive low-stock notifications. It utilizes Java for application 
 logic, XML for user interface design, and SQLite for persistent
 local data storage.
 
-This artifact was sleected for the Software Design and Engineering
-category of my CS 499 capstone becasuse it demonstrates my ability
-to develope, maintain, evaluate, and enhance an existing software
+This artifact was selected for the Software Design and Engineering
+category of my CS 499 capstone because it demonstrates my ability
+to develop, maintain, evaluate, and enhance an existing software
 application.
 
 ### Technologies Used
@@ -127,8 +127,6 @@ usability of the application.
 [View Enhanced Source Code](https://github.com/Carl32623/Carl32623.github.io/tree/master/artifacts/software-engineering/enhanced){: .btn .btn--primary}
 
 #### Application Screenshots
-
-<h3>Application Screenshots</h3>
 
 <p>
 The following screenshots demonstrate the original Inventory
