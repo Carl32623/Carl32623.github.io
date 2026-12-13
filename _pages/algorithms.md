@@ -241,7 +241,7 @@ and may vary depending on hardware, software,
 and execution conditions. DQN evaluation time
 does not include neural network training time.
 
-### Application Screenshots
+### Algorithm Visualizations
 
 <p>
 The following visualizations demonstrate the original maze
