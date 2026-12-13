@@ -334,7 +334,13 @@ while exhibiting different execution costs and characteristics.
 
 ### Artifact Narrative
 
-*Artifact narrative coming soon.*
+The Treasure Hunt AI project was originally developed in February 2026 during CS 370: Current and Emerging Trends in Computer Science. I selected this artifact because it demonstrates my skills in Python programming, artificial intelligence, algorithm development, and problem-solving. It also provided an opportunity to expand my understanding of traditional algorithms and compare them with machine learning techniques.
+
+For this enhancement, I implemented a breadth-first search algorithm and developed a method for comparing its performance against the original deep Q-learning agent. This enhancement demonstrates my ability to select appropriate data structures, implement graph traversal algorithms, evaluate computational efficiency, and develop modular software.
+
+One of the challenges I encountered was developing a fair comparison between two fundamentally different approaches to solving the same problem. Evaluating execution times, movement counts, and successful treasure retrieval helped me understand the importance of algorithm selection and computational trade-offs. Although both algorithms successfully reached the treasure in the same number of moves, BFS required significantly less execution time in the recorded test. This experience reinforced that more complex solutions are not necessarily more effective and that algorithm selection should depend on the requirements of the problem. Feedback obtained through testing helped me evaluate the effectiveness of both approaches.
+
+This enhancement primarily addressed Course Outcomes Three and Four by evaluating different computing solutions, considering design trade-offs, and applying appropriate algorithms and data structures. Course Outcome Two was partially addressed through technical documentation, performance comparisons, and visualizations. Course Outcomes One and Five, related to collaboration and security, were not directly addressed. Overall, this enhancement strengthened my understanding of algorithm efficiency, data structure selection, and evidence-based software development decisions.
 
 ### Source Code
 
