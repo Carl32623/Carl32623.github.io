@@ -342,7 +342,96 @@ settings, and authenticated database connections.
 
 ### Application Screenshots
 
-*Application screenshots coming soon.*
+#### Original Dashboard
+
+<figure style="text-align: center;">
+    <a href="{{ '/assets/images/databases/original-dashboard.png' | relative_url }}">
+        <img src="{{ '/assets/images/databases/original-dashboard.png' | relative_url }}"
+             alt="Original CS 340 Animal Rescue Dashboard"
+             style="width: 100%; border: 1px solid #ccc;">
+    </a>
+    <figcaption>
+        Figure 1. Original CS 340 Animal Rescue Dashboard
+        reproduced locally with minor environment
+        compatibility adjustments.
+    </figcaption>
+</figure>
+
+#### Enhanced Dashboard
+
+<figure style="text-align: center;">
+    <a href="{{ '/assets/images/databases/enhanced-dashboard.png' | relative_url }}">
+        <img src="{{ '/assets/images/databases/enhanced-dashboard.png' | relative_url }}"
+             alt="Enhanced Animal Rescue Dashboard"
+             style="width: 100%; border: 1px solid #ccc;">
+    </a>
+    <figcaption>
+        Figure 2. Enhanced dashboard featuring advanced
+        search functionality and 10,000 matching records
+        before search criteria are applied.
+    </figcaption>
+</figure>
+
+#### Advanced Database Search
+
+<figure style="text-align: center;">
+    <a href="{{ '/assets/images/databases/advanced-search.png' | relative_url }}">
+        <img src="{{ '/assets/images/databases/advanced-search.png' | relative_url }}"
+             alt="Advanced multi-criteria database search results"
+             style="width: 100%; border: 1px solid #ccc;">
+    </a>
+    <figcaption>
+        Figure 3. Advanced search combining animal type,
+        breed, age range, and outcome type to narrow
+        10,000 records to 124 matching results.
+    </figcaption>
+</figure>
+
+#### Dynamic Dropdowns and Input Validation
+
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start;">
+
+    <figure style="flex: 1 1 250px; margin: 0; text-align: center;">
+        <a href="{{ '/assets/images/databases/dynamic-dropdown.png' | relative_url }}">
+            <img src="{{ '/assets/images/databases/dynamic-dropdown.png' | relative_url }}"
+                 alt="Dynamic breed dropdown filtered by animal type"
+                 style="width: 100%; max-width: 350px; border: 1px solid #ccc;">
+        </a>
+        <figcaption>
+            Figure 4. Dynamic breed dropdown populated
+            using distinct MongoDB values based on
+            the selected animal type.
+        </figcaption>
+    </figure>
+
+    <figure style="flex: 1 1 250px; margin: 0; text-align: center;">
+        <a href="{{ '/assets/images/databases/input-validation.png' | relative_url }}">
+            <img src="{{ '/assets/images/databases/input-validation.png' | relative_url }}"
+                 alt="Invalid age range validation message"
+                 style="width: 100%; max-width: 350px; border: 1px solid #ccc;">
+        </a>
+        <figcaption>
+            Figure 5. Input validation preventing
+            searches with an invalid age range.
+        </figcaption>
+    </figure>
+
+</div>
+
+#### MongoDB Database Integration
+
+<figure style="text-align: center;">
+    <a href="{{ '/assets/images/databases/mongodb-compass.png' | relative_url }}">
+        <img src="{{ '/assets/images/databases/mongodb-compass.png' | relative_url }}"
+             alt="Animal shelter documents displayed in MongoDB Compass"
+             style="width: 100%; max-width: 800px; border: 1px solid #ccc;">
+    </a>
+    <figcaption>
+        Figure 6. MongoDB Compass displaying animal
+        shelter documents stored within the AAC
+        database and animals collection.
+    </figcaption>
+</figure>
 
 ### Artifact Narrative
 
