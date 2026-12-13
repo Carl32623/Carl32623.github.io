@@ -1,6 +1,8 @@
 ---
+title: "Professional Self-Assessment"
 permalink: /about/
-title: "Professional Self-Assesment"
+layout: single
+author_profile: true
 ---
 
 I’m Carl LaLonde, a computer science student at Southern New Hampshire
