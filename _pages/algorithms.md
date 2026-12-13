@@ -88,7 +88,97 @@ algorithms and data structures enhancement.
 
 ### Artifact Enhancements
 
-*Enhancement description coming soon.*
+#### Breadth-First Search (BFS)
+
+The primary enhancement implemented during my CS 499
+capstone was the addition of a breadth-first search
+(BFS) algorithm and a performance comparison between
+BFS and the original deep Q-learning agent.
+
+Breadth-first search systematically explores neighboring
+maze cells before progressing to the next level of
+the search. Because each movement within the maze has
+an equal cost, BFS guarantees the shortest available
+path to the treasure when a valid path exists.
+
+The original deep Q-learning implementation was
+preserved, allowing both algorithms to be evaluated
+within the same maze environment.
+
+#### Data Structures Implemented
+
+| Data Structure | Purpose |
+|---|---|
+| Queue (deque) | Manages cells awaiting exploration using FIFO ordering |
+| Set | Tracks visited cells and prevents redundant exploration |
+| Dictionary | Stores parent cells for path reconstruction |
+| List | Stores the reconstructed shortest path |
+| Tuple | Represents maze cell coordinates |
+| NumPy Array | Represents the maze environment |
+
+#### Algorithm Complexity
+
+Breadth-first search has the following theoretical
+time and space complexities:
+
+| Complexity | Big O | Description |
+|---|---|---|
+| Time | O(V + E) | Processes vertices and their connecting edges |
+| Space | O(V) | Stores queued cells, visited cells, and parent relationships |
+
+In this implementation, vertices represent accessible
+maze cells, while edges represent valid movements
+between neighboring cells.
+
+#### Algorithm Performance Evaluation
+
+A separate Python module was developed to evaluate
+and compare the performance of breadth-first search
+and deep Q-learning.
+
+The evaluation measures:
+
+- Successful treasure retrieval
+- Number of moves required
+- Algorithm execution time
+- Path taken through the maze
+
+These measurements provide a foundation for evaluating
+the advantages and limitations of each approach.
+
+#### Algorithm Comparison
+
+| Breadth-First Search | Deep Q-Learning |
+|---|---|
+| Traditional graph traversal algorithm | Reinforcement learning algorithm |
+| No model training required | Requires neural network training |
+| Guarantees the shortest path in an unweighted maze | Does not guarantee the shortest path |
+| Uses queues, sets, and dictionaries | Uses neural networks and experience replay |
+| Deterministic search process | Learns a navigation strategy through experience |
+
+#### Skills Demonstrated
+
+- Algorithm design and implementation
+- Graph traversal
+- Data structure selection
+- Computational complexity analysis
+- Reinforcement learning
+- Algorithm performance evaluation
+- Modular software development
+- Python programming
+- Functional testing
+- Technical documentation
+
+#### Benefits of the Enhancement
+
+- Provides a shortest-path benchmark
+- Enables comparison between traditional and AI-based algorithms
+- Demonstrates practical applications of data structures
+- Supports quantitative algorithm evaluation
+- Improves code modularity and maintainability
+- Preserves the original reinforcement learning implementation
+
+[View Enhanced Source Code](https://github.com/Carl32623/Carl32623.github.io/tree/master/artifacts/algorithms/enhanced){: .btn .btn--primary}
 
 ### Algorithm Performance and Results
 
