@@ -182,7 +182,64 @@ the advantages and limitations of each approach.
 
 ### Algorithm Performance and Results
 
-*Algorithm comparison results coming soon.*
+#### Testing Methodology
+
+Both algorithms were evaluated using the same 8x8
+maze environment, starting position, and target
+location.
+
+The evaluation compared successful treasure retrieval,
+the number of moves required, and algorithm execution
+time.
+
+#### Performance Results
+
+| Performance Metric | BFS | DQN |
+|---|---|---|
+| Starting position | (0, 0) | (0, 0) |
+| Target position | (7, 7) | (7, 7) |
+| Treasure reached | Yes | Yes |
+| Number of moves | 24 | 24 |
+| Execution time | 0.0740 ms | 35.6296 ms |
+| Training required | No | Yes |
+| Training time | N/A | 102.2 seconds |
+| Shortest path achieved | Yes | Yes |
+| Shortest path guaranteed | Yes | No |
+
+#### Performance Analysis
+
+Both algorithms successfully located the treasure
+in 24 moves, although they followed different paths
+through the maze.
+
+Breadth-first search completed its evaluation
+approximately 481 times faster than the trained
+deep Q-learning agent in this recorded test.
+
+The DQN model reached a reported training win rate
+of 100% at epoch 245 and successfully passed its
+completion check.
+
+#### Evaluation and Trade-Offs
+
+The results demonstrate that breadth-first search
+is an efficient solution for finding the shortest
+path within a known, unweighted maze.
+
+Deep Q-learning, in contrast, demonstrates the
+ability of an intelligent agent to develop a
+navigation strategy through experience and
+reinforcement learning.
+
+This comparison reinforced the importance of
+selecting algorithms based on problem requirements,
+computational costs, and the characteristics of
+the environment.
+
+Execution times represent a single recorded test
+and may vary depending on hardware, software,
+and execution conditions. DQN evaluation time
+does not include neural network training time.
 
 ### Application Screenshots
 
