@@ -200,7 +200,13 @@ preserving the original inventory management functionality.
 
 ### Artifact Narrative
 
-*Artifact narrative coming soon.*
+The Inventory Management App was originally developed in February 2025 during CS 360: Mobile Architecture and Programming. I selected this artifact because it demonstrates my skills in Java programming, mobile application development, user interface design, and database integration. It also provided an opportunity to apply the knowledge I have gained throughout the Computer Science program to an existing application.
+
+For this enhancement, I implemented a live inventory search feature that allows users to filter inventory items in real time. This improvement demonstrates my ability to evaluate existing software, identify opportunities for improvement, and integrate new functionality while preserving the application's original features.
+
+One of the challenges I encountered was becoming familiar with code I had written nearly two years earlier. I also needed to configure a newer version of Android Studio and install the appropriate SDK components. Revisiting this project reinforced the importance of code readability, documentation, and maintainability. I also learned the importance of managing project scope by focusing on live search rather than implementing multiple enhancements. Testing different search scenarios provided feedback that helped me evaluate the functionality and usability of the enhancement.
+
+This enhancement primarily addressed Course Outcomes Three and Four by designing a practical computing solution and applying appropriate software development tools and techniques to improve an existing application. Course Outcome Two was partially addressed through written documentation and visual demonstrations. Course Outcomes One and Five, related to collaboration and security, were not directly addressed. Overall, this experience strengthened my ability to evaluate, maintain, and enhance existing software applications.
 
 ### Source Code
 
