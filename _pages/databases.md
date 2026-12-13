@@ -90,7 +90,114 @@ database enhancement.
 
 ### Artifact Enhancements
 
-*Enhancement documentation coming soon.*
+#### Advanced Search and Filtering
+
+The primary enhancement implemented during my CS 499
+capstone was the addition of advanced database search
+and filtering functionality.
+
+The original application relied on predefined rescue
+categories, limiting the user's ability to search for
+animals with specific characteristics.
+
+The enhanced application allows users to customize
+their searches using the following criteria:
+
+- Animal type
+- Breed
+- Minimum age
+- Maximum age
+- Sex
+- Outcome type
+
+These search criteria can be combined with the existing
+rescue category filters to provide more precise
+database results.
+
+#### Dynamic Query Construction
+
+A dedicated `build_query()` method was introduced into
+the MongoDB driver to dynamically construct queries
+based on user-selected search criteria.
+
+This approach improves code reusability and
+maintainability by separating database query
+construction from the dashboard interface.
+
+#### Dynamic Dropdown Options
+
+The enhanced database driver includes a `get_distinct()`
+method that retrieves unique field values directly
+from MongoDB.
+
+This allows dropdown menus to be populated using
+existing database records rather than relying on
+hardcoded values. Breed options are also updated
+based on the selected animal type.
+
+#### Enhanced Database Retrieval
+
+The original `read()` method was expanded to support
+additional database operations, including:
+
+- Database-level sorting
+- Record limits
+- Record skipping for pagination
+- Field projection
+
+These capabilities provide greater flexibility when
+retrieving documents from MongoDB and establish a
+foundation for more scalable database applications.
+
+#### Database Portability
+
+The original application depended on a hardcoded
+connection to the university's Apporto environment.
+
+The enhanced application connects to a local MongoDB
+server, removing embedded remote database credentials
+and allowing the application to operate independently
+of the university's development environment.
+
+#### Before and After Comparison
+
+| Original Application | Enhanced Application |
+|---|---|
+| Predefined rescue filters | Advanced customizable search filters |
+| Manually constructed queries | Dynamic query construction |
+| Hardcoded remote connection | Local MongoDB connection |
+| Basic document retrieval | Expanded document retrieval capabilities |
+| No field projection support | Selective field retrieval |
+| No database-level pagination support | Pagination support within the database driver |
+| Limited search flexibility | Combined search criteria |
+| Limited search feedback | Matching record count |
+| University-dependent environment | Improved application portability |
+
+#### Skills Demonstrated
+
+- NoSQL database development
+- MongoDB query construction
+- Python and PyMongo integration
+- CRUD operations
+- Database filtering and sorting
+- Database pagination
+- Field projection
+- Dynamic data retrieval
+- Input validation
+- Modular software design
+- Database-driven user interface development
+
+#### Benefits of the Enhancement
+
+- Greater flexibility when searching database records
+- Improved database query reusability
+- More precise search results
+- Improved application portability
+- Improved code maintainability
+- Reduced retrieval of unnecessary document fields
+- Better foundation for future application expansion
+
+[View Enhanced Source Code](https://github.com/Carl32623/Carl32623.github.io/tree/master/artifacts/databases/enhanced){: .btn .btn--primary}
 
 ### Database Design and Functionality
 
